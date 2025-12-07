@@ -15,11 +15,13 @@ title: 世界一流のエンジニアの思考法
 
 # 世界一流のエンジニアの思考法
 
+<div class="text-2xl opacity-80 mb-8">
 価値を最大化するマインドセットと実践
+</div>
 
 <div class="pt-12">
-  <span @click="$slidev.nav.next" class="px-2 py-1 rounded cursor-pointer" hover="bg-white bg-opacity-10">
-    Press Space for next page <carbon:arrow-right class="inline"/>
+  <span @click="$slidev.nav.next" class="px-4 py-2 rounded-full bg-white bg-opacity-10 hover:bg-opacity-20 cursor-pointer transition duration-300">
+    Start Presentation <carbon:arrow-right class="inline align-middle"/>
   </span>
 </div>
 
@@ -29,18 +31,41 @@ layout: default
 
 # アジェンダ
 
-1. **Be Lazy（怠惰であれ）**：価値最大化のマインドセット
-2. **20/80 の法則と優先順位**：一点突破の極意
-3. **仮説思考**：手を動かす前に頭を動かす
-4. **基礎への向き合い方**：急がば回れ
-5. **まとめ**
+<div class="grid grid-cols-1 gap-4 mt-8 text-xl">
+
+<div class="hover:bg-gray-100 p-2 rounded transition">
+  <carbon:time class="inline-block mr-2 text-blue-500" />
+  <b>1. Be Lazy（怠惰であれ）</b>
+  <div class="text-sm opacity-60 ml-9">価値最大化のマインドセット</div>
+</div>
+
+<div class="hover:bg-gray-100 p-2 rounded transition">
+  <carbon:chart-pie class="inline-block mr-2 text-blue-500" />
+  <b>2. 20/80 の法則と優先順位</b>
+  <div class="text-sm opacity-60 ml-9">一点突破の極意</div>
+</div>
+
+<div class="hover:bg-gray-100 p-2 rounded transition">
+  <carbon:idea class="inline-block mr-2 text-blue-500" />
+  <b>3. 仮説思考</b>
+  <div class="text-sm opacity-60 ml-9">手を動かす前に頭を動かす</div>
+</div>
+
+<div class="hover:bg-gray-100 p-2 rounded transition">
+  <carbon:education class="inline-block mr-2 text-blue-500" />
+  <b>4. 基礎への向き合い方</b>
+  <div class="text-sm opacity-60 ml-9">急がば回れ</div>
+</div>
+
+</div>
 
 ---
-layout: center
+layout: section
 class: text-center
 ---
 
-# 1. Be Lazy（怠惰であれ）
+# 1. Be Lazy
+## （怠惰であれ）
 
 ---
 layout: default
@@ -48,15 +73,27 @@ layout: default
 
 # 「怠惰であれ」とは？
 
-世界一流のエンジニアが持つマインドセット **"Be Lazy"**
-
-- **誤解**：ぼーっと怠けることではない
-- **本質**：「より少ない時間で最大の価値を生み出す」こと
-- **レイジワーク（Efficient Value Maximization）**
-  - 少ない努力と時間で大きな結果を出す
-  - 数や長時間労働ではなく、「価値の高いものだけをやる習慣」
-
-> 「どうすればこの作業を減らせるか？」を常に問い続ける
+<div class="flex items-center gap-8 mt-8">
+  <div class="flex-1">
+    <div class="text-xl font-bold mb-4">世界一流のエンジニアが持つマインドセット <br><span class="text-blue-600">"Be Lazy"</span></div>
+    <ul class="space-y-4">
+      <li class="flex items-start"><carbon:warning class="text-red-500 mr-2 mt-1 flex-shrink-0"/> <div><b>誤解</b>：<br>ぼーっと怠けることではない</div></li>
+      <li class="flex items-start"><carbon:checkmark class="text-green-500 mr-2 mt-1 flex-shrink-0"/> <div><b>本質</b>：<br>「より少ない時間で最大の価値を生み出す」こと</div></li>
+    </ul>
+  </div>
+  <div class="flex-1 bg-gray-50 p-6 rounded-xl shadow-md border-l-4 border-blue-500">
+    <div class="font-bold text-lg mb-2">レイジワーク (Efficient Value Maximization)</div>
+    <div class="text-sm opacity-80">
+      <ul class="list-disc pl-4 space-y-2">
+        <li>少ない努力と時間で大きな結果を出す</li>
+        <li>数や長時間労働ではなく、「価値の高いものだけをやる習慣」</li>
+      </ul>
+    </div>
+    <div class="mt-4 pt-4 border-t border-gray-200 text-center font-bold text-blue-700">
+      「どうすればこの作業を減らせるか？」
+    </div>
+  </div>
+</div>
 
 ---
 layout: default
@@ -64,16 +101,34 @@ layout: default
 
 # 20/80 の法則（パレート原則）
 
-成果の 80%は、20%の仕事から生まれる
+<div class="grid grid-cols-2 gap-8 mt-8 items-center">
+  <div class="bg-gradient-to-br from-blue-500 to-indigo-600 text-white p-8 rounded-full aspect-square flex flex-col justify-center items-center shadow-lg text-center transform hover:scale-105 transition duration-500">
+    <div class="text-6xl font-bold">20%</div>
+    <div class="text-xl mt-2">の仕事が</div>
+    <div class="text-6xl font-bold mt-4">80%</div>
+    <div class="text-xl mt-2">の成果を生む</div>
+  </div>
 
-- **選択と集中**
+  <div>
+    <h3 class="text-xl font-bold mb-4 border-b pb-2">選択と集中</h3>
+    <ul class="space-y-6">
+      <li class="flex items-start bg-blue-50 p-3 rounded-lg border border-blue-100">
+        <carbon:checkbox-checked class="mt-1 mr-3 text-blue-600 flex-shrink-0 text-xl" />
+        <span>インパクトの大きい <b>20%</b> の仕事に集中する</span>
+      </li>
+      <li class="flex items-start p-3 opacity-60">
+        <carbon:trash-can class="mt-1 mr-3 text-gray-500 flex-shrink-0 text-xl" />
+        <span>残りの 80%は思い切って捨てるか、後回しにする</span>
+      </li>
+    </ul>
 
-  - インパクトの大きい **20%** の仕事に集中する
-  - 残りの 80%は思い切って捨てるか、後回しにする
-
-- **具体例**
-  - ソフトウェア機能の利用率は 40%程度
-  - 資料作成：フォントや体裁（80%の努力）より、伝わる内容（20%の核心）に注力
+    <div class="mt-8 bg-yellow-50 p-4 rounded text-sm text-yellow-800 border-l-4 border-yellow-400">
+      <b>💡 具体例</b><br>
+      ソフトウェア機能の利用率は 40%程度。<br>
+      資料作成では、フォントや体裁（80%の努力）より、伝わる内容（20%の核心）に注力する。
+    </div>
+  </div>
+</div>
 
 ---
 layout: default
@@ -81,28 +136,34 @@ layout: default
 
 # 優先順位の極意：「あえて 1 つだけ」
 
-日本人と一流エンジニアの思考の違い
+<div class="grid grid-cols-2 gap-6 mt-8 h-80">
 
-<div class="grid grid-cols-2 gap-4 mt-8">
-
-<div class="bg-gray-100 p-4 rounded-lg text-gray-800">
-
-### 🇯🇵 一般的な傾向
-
-- 「全て重要。全部やりたい」
-- 優先順位はただの実施順序
-- 結局リソースが分散し、中途半端に
-
+<div class="bg-gray-100 p-6 rounded-xl relative overflow-hidden group hover:shadow-lg transition">
+  <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition">
+    <carbon:user-multiple class="text-9xl text-gray-800"/>
+  </div>
+  <h3 class="text-xl font-bold text-gray-700 mb-4 flex items-center">
+    <span class="text-2xl mr-2">🇯🇵</span> 一般的な傾向
+  </h3>
+  <ul class="space-y-3 text-gray-600">
+    <li class="flex items-center"><carbon:close-outline class="mr-2 text-red-500"/> 「全て重要。全部やりたい」</li>
+    <li class="flex items-center"><carbon:list class="mr-2"/> 優先順位はただの実施順序</li>
+    <li class="flex items-center"><carbon:chart-scatter class="mr-2"/> 結局リソースが分散し、中途半端に</li>
+  </ul>
 </div>
 
-<div class="bg-blue-100 p-4 rounded-lg text-gray-800">
-
-### 🌎 世界一流の思考
-
-- 「**最初の 1 個**以外はやらない」
-- 最も効果が大きいものだけピックアップ
-- 終わるまで他のことには手を出さない
-
+<div class="bg-blue-600 text-white p-6 rounded-xl relative overflow-hidden shadow-lg transform hover:-translate-y-1 transition duration-300">
+  <div class="absolute top-0 right-0 p-4 opacity-10">
+    <carbon:earth-filled class="text-9xl text-white"/>
+  </div>
+  <h3 class="text-xl font-bold mb-4 flex items-center">
+    <span class="text-2xl mr-2">🌎</span> 世界一流の思考
+  </h3>
+  <ul class="space-y-3">
+    <li class="flex items-center"><carbon:star class="mr-2 text-yellow-300"/> 「<b>最初の 1 個</b>以外はやらない」</li>
+    <li class="flex items-center"><carbon:trophy class="mr-2 text-yellow-300"/> 最も効果が大きいものだけピックアップ</li>
+    <li class="flex items-center"><carbon:locked class="mr-2"/> 終わるまで他のことには手を出さない</li>
+  </ul>
 </div>
 
 </div>
@@ -113,14 +174,29 @@ layout: default
 
 # やることを減らす 4 つの方法
 
-1. **1 つだけピックアップする**
-   - マルチタスクを排除し、シングルタスクに徹底する
-2. **時間を固定してできることを最大化する**
-   - 「終わるまでやる」ではなく「時間内で終わらせる」
-3. **準備・持ち帰りをやめてその場で解決する**
-   - 会議の準備や持ち帰りは時間の無駄
-4. **物理的にやることを減らす**
-   - 不要な機能、不要な会議、不要なコードを削除する
+<div class="grid grid-cols-2 gap-4 mt-6">
+
+<div class="card bg-white border border-gray-200 p-4 rounded shadow-sm hover:shadow-md transition">
+  <div class="text-blue-600 font-bold mb-2 flex items-center"><carbon:number-1 class="mr-2 text-xl"/> 1 つだけピックアップする</div>
+  <div class="text-sm opacity-80">マルチタスクを排除し、シングルタスクに徹底する</div>
+</div>
+
+<div class="card bg-white border border-gray-200 p-4 rounded shadow-sm hover:shadow-md transition">
+  <div class="text-blue-600 font-bold mb-2 flex items-center"><carbon:number-2 class="mr-2 text-xl"/> 時間を固定して成果を最大化</div>
+  <div class="text-sm opacity-80">「終わるまでやる」ではなく「時間内で終わらせる」</div>
+</div>
+
+<div class="card bg-white border border-gray-200 p-4 rounded shadow-sm hover:shadow-md transition">
+  <div class="text-blue-600 font-bold mb-2 flex items-center"><carbon:number-3 class="mr-2 text-xl"/> 準備・持ち帰りをやめて即解決</div>
+  <div class="text-sm opacity-80">会議の準備や持ち帰りは時間の無駄</div>
+</div>
+
+<div class="card bg-white border border-gray-200 p-4 rounded shadow-sm hover:shadow-md transition">
+  <div class="text-blue-600 font-bold mb-2 flex items-center"><carbon:number-4 class="mr-2 text-xl"/> 物理的にやることを減らす</div>
+  <div class="text-sm opacity-80">不要な機能、不要な会議、不要なコードを削除する</div>
+</div>
+
+</div>
 
 ---
 layout: default
@@ -128,27 +204,56 @@ layout: default
 
 # 実践例：会議と集中
 
-### 会議のハック
+<div class="grid grid-cols-2 gap-8 mt-8">
 
-- **日本**：事前準備資料作成 → 会議 → 持ち帰り → 議事録作成
-- **一流**：
-  - アジェンダは大まかのみ
-  - 議事録はその場で要点だけメモして共有
-  - **意思決定もその場で行う**
+<div>
+  <h3 class="font-bold text-lg mb-4 flex items-center border-b-2 border-blue-500 pb-2">
+    <carbon:group-presentation class="mr-2"/> 会議のハック
+  </h3>
+  <div class="space-y-4">
+    <div class="opacity-60 text-sm">
+      <div class="font-bold mb-1">Before (日本的)</div>
+      事前準備 → 会議 → 持ち帰り → 議事録
+    </div>
+    <div class="bg-blue-50 p-4 rounded-lg text-blue-900 border border-blue-100 shadow-sm relative overflow-hidden">
+      <div class="absolute top-0 right-0 p-2 opacity-10">
+        <carbon:rocket class="text-6xl"/>
+      </div>
+      <div class="font-bold mb-2">After (一流)</div>
+      <ul class="list-disc pl-4 space-y-1 text-sm z-10 relative">
+        <li>アジェンダは大まかのみ</li>
+        <li>議事録はその場で要点だけメモ</li>
+        <li><b>意思決定もその場で行う</b></li>
+      </ul>
+    </div>
+  </div>
+</div>
 
-### 集中のハック
+<div>
+  <h3 class="font-bold text-lg mb-4 flex items-center border-b-2 border-green-500 pb-2">
+    <carbon:hourglass class="mr-2"/> 集中のハック
+  </h3>
 
-- **1 日 4 時間は 1 つのことだけに集中**
-- マルチタスクのコンテキストスイッチによるロスを防ぐ
+  <div class="bg-gray-100 p-6 rounded-lg text-center border-2 border-dashed border-gray-300">
+    <div class="text-4xl font-bold text-gray-800 mb-2">4時間</div>
+    <div class="text-sm text-gray-600">1つのことだけに集中する</div>
+  </div>
+
+  <div class="mt-4 flex items-start text-sm opacity-80 bg-yellow-50 p-3 rounded text-yellow-800">
+    <carbon:warning-alt class="mr-2 mt-1 flex-shrink-0"/>
+    マルチタスクのコンテキストスイッチによるロスを防ぐ
+  </div>
+</div>
+
+</div>
 
 ---
-layout: center
+layout: section
 class: text-center
 ---
 
 # 2. 仮説思考のアプローチ
-
-「まずは手を動かせ」は悪である
+<div class="mt-4 opacity-60">「まずは手を動かせ」は悪である</div>
 
 ---
 layout: default
@@ -156,45 +261,41 @@ layout: default
 
 # 手を動かす前に「頭」を動かす
 
-### ❌ やってはいけないこと
+<div class="grid grid-cols-2 gap-8 mt-12">
 
-- 「とりあえず手を動かして試行錯誤する」
-- 「闇雲にいじってみる」
-  - 時間の浪費
-  - 根本原因にたどり着けない
-
-### ✅ 合理的アプローチ
-
-1. **情報収集**：まず事実やログ、データを集める
-2. **仮説構築**：集めた事実から「何が起きているか」仮説を立てる
-3. **検　　証**：仮説を証明するために、**ここで初めて手を動かす**
-
----
-layout: split
----
-
-# 事例：エラー対応の差
-
-<div class="px-4">
-
-### 凡人のアプローチ
-
-- エラーが出た！
-- とりあえず怪しそうなところを書き換えて実行
-- ダメだった、次ここを直してみよう
-- （数時間経過）
-- 結局直らない、疲弊する
-
+<div class="opacity-70 grayscale transition hover:grayscale-0 hover:opacity-100 duration-500">
+  <h3 class="text-red-500 font-bold mb-4 flex items-center">
+    <carbon:close-filled class="mr-2"/> やってはいけないこと
+  </h3>
+  <ul class="space-y-2 list-disc pl-5">
+    <li>「とりあえず手を動かして試行錯誤する」</li>
+    <li>「闇雲にいじってみる」</li>
+  </ul>
+  <div class="mt-4 text-sm text-red-500 border border-red-200 bg-red-50 p-3 rounded">
+    → 時間の浪費<br>
+    → 根本原因にたどり着けない
+  </div>
 </div>
 
-<div class="px-4">
-
-### 一流のアプローチ
-
-- エラーが出た。ログを見る
-- 「この挙動からすると、A モジュールのメモリリークの可能性が高い」（**仮説**）
-- A モジュールを検証するコードを少し書く（**検証**）
-- **一発で解決**
+<div class="transform scale-105 bg-white shadow-xl p-6 rounded-xl border-t-4 border-green-500">
+  <h3 class="text-green-600 font-bold mb-4 flex items-center">
+    <carbon:checkmark-filled class="mr-2"/> 合理的アプローチ
+  </h3>
+  <div class="flex flex-col space-y-4">
+    <div class="flex items-center p-2 rounded hover:bg-green-50 transition">
+      <div class="w-8 h-8 rounded-full bg-green-100 text-green-600 flex items-center justify-center font-bold mr-3">1</div>
+      <div><b>情報収集</b> <span class="text-sm opacity-60 ml-2">事実・ログ・データ</span></div>
+    </div>
+    <div class="flex items-center p-2 rounded hover:bg-green-50 transition">
+      <div class="w-8 h-8 rounded-full bg-green-100 text-green-600 flex items-center justify-center font-bold mr-3">2</div>
+      <div><b>仮説構築</b> <span class="text-sm opacity-60 ml-2">「何が起きているか」推測</span></div>
+    </div>
+    <div class="flex items-center p-2 rounded bg-green-50 border border-green-100 shadow-sm">
+      <div class="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold mr-3 shadow-lg ring-2 ring-green-200">3</div>
+      <div><b>検　　証</b> <span class="text-sm opacity-60 ml-2">ここで初めて手を動かす</span></div>
+    </div>
+  </div>
+</div>
 
 </div>
 
@@ -202,19 +303,78 @@ layout: split
 layout: default
 ---
 
+# 事例：エラー対応の差
+
+<div class="grid grid-cols-2 gap-6 mt-8">
+
+<div class="bg-red-50 p-6 rounded-lg border border-red-100">
+  <h3 class="font-bold text-red-800 mb-4 flex items-center"><carbon:user class="mr-2"/> 凡人のアプローチ</h3>
+  <div class="space-y-3 text-sm text-red-900">
+    <div class="flex items-center"><carbon:arrow-right class="mr-2 opacity-50"/> エラーが出た！</div>
+    <div class="flex items-center"><carbon:arrow-right class="mr-2 opacity-50"/> とりあえず怪しそうなところを書き換えて実行</div>
+    <div class="flex items-center"><carbon:arrow-right class="mr-2 opacity-50"/> ダメだった、次ここを直してみよう</div>
+    <div class="flex items-center font-bold"><carbon:time class="mr-2"/> （数時間経過）</div>
+    <div class="flex items-center"><carbon:face-dizzy class="mr-2"/> 結局直らない、疲弊する</div>
+  </div>
+</div>
+
+<div class="bg-blue-50 p-6 rounded-lg border border-blue-100 shadow-md">
+  <h3 class="font-bold text-blue-800 mb-4 flex items-center"><carbon:badge class="mr-2"/> 一流のアプローチ</h3>
+  <div class="space-y-3 text-sm text-blue-900">
+    <div class="flex items-center"><carbon:arrow-right class="mr-2 opacity-50"/> エラーが出た。ログを見る</div>
+    <div class="flex items-center bg-white p-2 rounded shadow-sm border border-blue-100">
+      <carbon:idea class="mr-2 text-yellow-500"/> 「Aモジュールのメモリリークの可能性が高い」
+      <span class="ml-auto text-xs font-bold text-blue-500 border border-blue-500 px-1 rounded">仮説</span>
+    </div>
+    <div class="flex items-center"><carbon:code class="mr-2 opacity-50"/> Aモジュールを検証するコードを少し書く</div>
+    <div class="flex items-center font-bold text-lg text-blue-700 mt-2 bg-blue-100 p-2 rounded justify-center">
+      <carbon:checkmark-outline class="mr-2"/> 一発で解決
+    </div>
+  </div>
+</div>
+
+</div>
+
+---
+layout: section
+class: text-center
+---
+
 # 3. 基礎への向き合い方
+<div class="mt-4 opacity-60">急がば回れ</div>
 
-一流は「何でもすぐ分かる天才」ではない
+---
+layout: default
+---
 
-- **「分からない」への態度**
+# 基礎への向き合い方
 
-  - 凡人：焦って「とりあえず動くもの」を作ろうとする（コピペなど）
-  - 一流：**分からないからこそ、立ち止まる**
+<div class="flex gap-8 mt-8">
+  <div class="w-1/3 relative">
+    <div class="text-9xl font-serif opacity-5 absolute -top-10 -left-4">?</div>
+    <div class="font-bold text-xl mb-4 relative z-10 pt-4">一流は「何でもすぐ分かる天才」ではない</div>
+    <p class="text-sm opacity-80 leading-relaxed">
+      一流とは「分からないことがない人」ではなく、<br><br>
+      <span class="font-bold text-blue-600 border-b-2 border-blue-200">「分からないことに<br>正しく向き合える人」</span>
+    </p>
+  </div>
 
-- **急がば回れ**
-  - 基礎の理解、根本的な仕組みの理解に時間をかける
-  - マネージャーであっても、納得するまで 1 時間でも質問を続ける
-  - 「分からないこと」に正しく向き合い、知識を積み重ねる
+  <div class="w-2/3 grid grid-cols-1 gap-4">
+    <div class="p-4 bg-gray-50 rounded border-l-4 border-gray-400 opacity-70">
+      <div class="text-xs font-bold text-gray-500 mb-1">凡人の態度</div>
+      <div>焦って「とりあえず動くもの」を作ろうとする（コピペなど）</div>
+    </div>
+    <div class="p-5 bg-blue-50 rounded border-l-4 border-blue-500 shadow-md">
+      <div class="text-xs font-bold text-blue-500 mb-1 flex items-center"><carbon:star-filled class="mr-1"/> 一流の態度</div>
+      <div class="text-lg font-bold mb-2 text-blue-900">分からないからこそ、立ち止まる</div>
+      <ul class="list-disc pl-5 text-sm space-y-2 text-blue-800">
+        <li>基礎の理解、根本的な仕組みの理解に時間をかける</li>
+        <li>納得するまで1時間でも質問を続ける（たとえマネージャーでも）</li>
+        <li>知識を積み重ねる「急がば回れ」の精神</li>
+      </ul>
+    </div>
+  </div>
+</div>
 
 ---
 layout: center
@@ -229,25 +389,49 @@ layout: default
 
 # Takeaways
 
-1. **Be Lazy**
+<div class="grid grid-cols-2 gap-6 mt-4">
 
-   - 「より少ない時間で最大の価値」を目指す
-   - 忙しいことは美徳ではない
+<div class="bg-white border border-gray-100 p-5 rounded-xl shadow-sm hover:shadow-md transition">
+  <div class="flex items-center mb-2">
+    <div class="bg-blue-100 p-2 rounded-full mr-3"><carbon:time class="text-blue-600"/></div>
+    <h3 class="font-bold">Be Lazy</h3>
+  </div>
+  <p class="text-sm opacity-70 pl-11">「より少ない時間で最大の価値」を目指す。<br>忙しいことは美徳ではない。</p>
+</div>
 
-2. **選択と集中（20/80）**
+<div class="bg-white border border-gray-100 p-5 rounded-xl shadow-sm hover:shadow-md transition">
+  <div class="flex items-center mb-2">
+    <div class="bg-indigo-100 p-2 rounded-full mr-3"><carbon:chart-pie class="text-indigo-600"/></div>
+    <h3 class="font-bold">選択と集中（20/80）</h3>
+  </div>
+  <p class="text-sm opacity-70 pl-11">本当に重要な「1つ」以外は捨てる勇気を持つ。</p>
+</div>
 
-   - 本当に重要な「1 つ」以外は捨てる勇気を持つ
+<div class="bg-white border border-gray-100 p-5 rounded-xl shadow-sm hover:shadow-md transition">
+  <div class="flex items-center mb-2">
+    <div class="bg-yellow-100 p-2 rounded-full mr-3"><carbon:idea class="text-yellow-600"/></div>
+    <h3 class="font-bold">仮説思考</h3>
+  </div>
+  <p class="text-sm opacity-70 pl-11">手を動かす前に、情報を集め、仮説を立てる。</p>
+</div>
 
-3. **仮説思考**
+<div class="bg-white border border-gray-100 p-5 rounded-xl shadow-sm hover:shadow-md transition">
+  <div class="flex items-center mb-2">
+    <div class="bg-green-100 p-2 rounded-full mr-3"><carbon:education class="text-green-600"/></div>
+    <h3 class="font-bold">基礎を大切に</h3>
+  </div>
+  <p class="text-sm opacity-70 pl-11">分からない時は立ち止まり、根本理解に時間を割く。</p>
+</div>
 
-   - 手を動かす前に、情報を集め、仮説を立てる
-
-4. **基礎を大切に**
-   - 分からない時は立ち止まり、根本理解に時間を割く
+</div>
 
 ---
-layout: center
+layout: end
 class: text-center
 ---
 
 # ご清聴ありがとうございました
+
+<div class="mt-8 text-sm opacity-60">
+  Reference: 『世界一流エンジニアの思考法』 (牛尾 剛 著)
+</div>
