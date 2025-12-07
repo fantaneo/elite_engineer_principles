@@ -1,6 +1,7 @@
 ---
 theme: seriph
-background: https://source.unsplash.com/collection/94734566/1920x1080
+colorSchema: 'light'
+background: '#ffffff'
 class: text-center
 highlighter: shiki
 lineNumbers: false
@@ -20,7 +21,7 @@ title: 世界一流のエンジニアの思考法
 </div>
 
 <div class="pt-12">
-  <span @click="$slidev.nav.next" class="px-4 py-2 rounded-full bg-white bg-opacity-10 hover:bg-opacity-20 cursor-pointer transition duration-300">
+  <span @click="$slidev.nav.next" class="px-4 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700 cursor-pointer transition duration-300 shadow-lg">
     Start Presentation <carbon:arrow-right class="inline align-middle"/>
   </span>
 </div>
