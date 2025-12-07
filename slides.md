@@ -69,31 +69,67 @@ class: text-center
 ## （怠惰であれ）
 
 ---
-layout: default
+layout: center
+class: text-center
 ---
 
 # 「怠惰であれ」とは？
 
-<div class="flex items-center gap-8 mt-8">
-  <div class="flex-1">
-    <div class="text-xl font-bold mb-4">世界一流のエンジニアが持つマインドセット <br><span class="text-blue-600">"Be Lazy"</span></div>
-    <ul class="space-y-4">
-      <li class="flex items-start"><carbon:warning class="text-red-500 mr-2 mt-1 flex-shrink-0"/> <div><b>誤解</b>：<br>ぼーっと怠けることではない</div></li>
-      <li class="flex items-start"><carbon:checkmark class="text-green-500 mr-2 mt-1 flex-shrink-0"/> <div><b>本質</b>：<br>「より少ない時間で最大の価値を生み出す」こと</div></li>
-    </ul>
-  </div>
-  <div class="flex-1 bg-gray-50 p-6 rounded-xl shadow-md border-l-4 border-blue-500">
-    <div class="font-bold text-lg mb-2">レイジワーク (Efficient Value Maximization)</div>
-    <div class="text-sm opacity-80">
-      <ul class="list-disc pl-4 space-y-2">
-        <li>少ない努力と時間で大きな結果を出す</li>
-        <li>数や長時間労働ではなく、「価値の高いものだけをやる習慣」</li>
-      </ul>
+<div class="text-3xl font-bold mb-8">
+  世界一流のエンジニアが持つマインドセット <br>
+  <span class="text-blue-600 text-6xl block mt-4">"Be Lazy"</span>
+</div>
+
+<div class="grid grid-cols-2 gap-12 text-left max-w-4xl mx-auto">
+  <div class="bg-gray-100 p-6 rounded-xl border border-gray-200 opacity-70">
+    <div class="flex items-center text-xl font-bold mb-4 text-gray-600">
+      <carbon:warning class="text-red-500 mr-2"/> 誤解
     </div>
-    <div class="mt-4 pt-4 border-t border-gray-200 text-center font-bold text-blue-700">
-      「どうすればこの作業を減らせるか？」
+    <div class="text-lg">
+      ぼーっと怠けることではない
     </div>
   </div>
+
+  <div class="bg-blue-50 p-6 rounded-xl border-2 border-blue-500 shadow-lg transform scale-105">
+    <div class="flex items-center text-xl font-bold mb-4 text-blue-800">
+      <carbon:checkmark class="text-green-500 mr-2"/> 本質
+    </div>
+    <div class="text-2xl font-bold text-red-600 leading-relaxed">
+      「より少ない時間で<br>最大の価値を生み出す」こと
+    </div>
+  </div>
+</div>
+
+---
+layout: default
+---
+
+# レイジワーク (Efficient Value Maximization)
+
+<div class="flex flex-col h-full justify-center">
+
+<div class="grid grid-cols-1 gap-8">
+<div class="bg-white p-8 rounded-xl shadow-md border-l-8 border-blue-500">
+<ul class="space-y-6 text-xl">
+<li class="flex items-start">
+<carbon:arrow-right class="mt-1.5 mr-3 text-blue-500 flex-shrink-0" />
+<span>少ない努力と時間で<span class="font-bold text-blue-700">大きな結果</span>を出す</span>
+</li>
+<li class="flex items-start">
+<carbon:arrow-right class="mt-1.5 mr-3 text-blue-500 flex-shrink-0" />
+<span>数や長時間労働ではなく、<span class="font-bold text-red-600">「価値の高いものだけをやる習慣」</span></span>
+</li>
+</ul>
+</div>
+
+<div class="text-center mt-8">
+<div class="inline-block bg-blue-600 text-white text-2xl font-bold px-12 py-6 rounded-full shadow-lg">
+<carbon:idea class="inline-block mr-3 mb-1"/>
+「どうすればこの作業を減らせるか？」
+</div>
+</div>
+</div>
+
 </div>
 
 ---
@@ -102,33 +138,45 @@ layout: default
 
 # 20/80 の法則（パレート原則）
 
-<div class="grid grid-cols-2 gap-8 mt-8 items-center">
-  <div class="bg-gradient-to-br from-blue-500 to-indigo-600 text-white p-8 rounded-full aspect-square flex flex-col justify-center items-center shadow-lg text-center transform hover:scale-105 transition duration-500">
-    <div class="text-6xl font-bold">20%</div>
-    <div class="text-xl mt-2">の仕事が</div>
-    <div class="text-6xl font-bold mt-4">80%</div>
-    <div class="text-xl mt-2">の成果を生む</div>
-  </div>
+<div class="grid grid-cols-2 gap-8 mt-4 items-center h-full">
 
-  <div>
-    <h3 class="text-xl font-bold mb-4 border-b pb-2">選択と集中</h3>
-    <ul class="space-y-6">
-      <li class="flex items-start bg-blue-50 p-3 rounded-lg border border-blue-100">
-        <carbon:checkbox-checked class="mt-1 mr-3 text-blue-600 flex-shrink-0 text-xl" />
-        <span>インパクトの大きい <b>20%</b> の仕事に集中する</span>
-      </li>
-      <li class="flex items-start p-3 opacity-60">
-        <carbon:trash-can class="mt-1 mr-3 text-gray-500 flex-shrink-0 text-xl" />
-        <span>残りの 80%は思い切って捨てるか、後回しにする</span>
-      </li>
-    </ul>
-
-<div class="mt-8 bg-yellow-50 p-4 rounded text-sm text-yellow-800 border-l-4 border-yellow-400">
-  <b>💡 具体例</b><br>
-  ソフトウェア機能の利用率は 40%程度。<br>
-  資料作成では、フォントや体裁（80%の努力）より、伝わる内容（20%の核心）に注力する。
+<div class="flex flex-col items-center justify-center">
+<div class="bg-gradient-to-br from-blue-600 to-indigo-700 text-white p-8 rounded-full aspect-square flex flex-col justify-center items-center shadow-2xl text-center transform hover:scale-105 transition duration-500 w-72 h-72 border-4 border-blue-200">
+<div class="text-6xl font-bold filter drop-shadow-lg">20%</div>
+<div class="text-lg mt-1 font-medium opacity-90">の仕事が</div>
+<div class="w-12 h-1 bg-white/30 my-2 rounded-full"></div>
+<div class="text-6xl font-bold filter drop-shadow-lg">80%</div>
+<div class="text-lg mt-1 font-medium opacity-90">の成果を生む</div>
 </div>
-  </div>
+</div>
+
+<div class="flex flex-col gap-4">
+
+<div class="bg-blue-50 border-l-8 border-blue-600 p-4 rounded-r-xl shadow-sm">
+<h3 class="font-bold text-blue-800 text-lg mb-1 flex items-center">
+<carbon:checkbox-checked-filled class="mr-2 text-2xl"/> 集中すべき 20%
+</h3>
+<p class="text-blue-900 text-sm">最もインパクトの大きい仕事にリソースを全振りする。</p>
+</div>
+
+<div class="bg-gray-100 border-l-8 border-gray-400 p-4 rounded-r-xl shadow-sm opacity-80">
+<h3 class="font-bold text-gray-700 text-lg mb-1 flex items-center">
+<carbon:trash-can class="mr-2 text-2xl"/> 捨てるべき 80%
+</h3>
+<p class="text-gray-800 text-sm">「やったほうがいい」程度の仕事は、<br>思い切って捨てるか後回しにする。</p>
+</div>
+
+<div class="mt-1 bg-yellow-50 p-3 rounded-xl border border-yellow-200 text-sm text-yellow-900 flex items-start shadow-sm">
+<carbon:light-filled class="text-yellow-500 text-2xl mr-3 flex-shrink-0 mt-1"/>
+<div>
+<b>具体例：資料作成</b><br>
+フォントや体裁の微調整（80%の労力）よりも、<br>
+<span class="font-bold underline decoration-yellow-500 decoration-2">「伝わる内容構成」（20%の核心）</span>に時間を使う。
+</div>
+</div>
+
+</div>
+
 </div>
 
 ---
