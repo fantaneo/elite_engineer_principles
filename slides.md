@@ -379,6 +379,92 @@ layout: default
 layout: default
 ---
 
+# 網羅思考 vs 仮説思考
+
+<div class="grid grid-cols-2 gap-8 mt-8">
+
+<div class="bg-gray-100 p-6 rounded-lg border border-gray-300 opacity-80">
+  <h3 class="font-bold text-gray-700 mb-4 flex items-center">
+    <carbon:search class="mr-2"/> 網羅思考 (Bad)
+  </h3>
+  <div class="text-sm space-y-3">
+    <p>「まずは情報を集めよう」</p>
+    <ul class="list-disc pl-5 space-y-1">
+      <li>手当たり次第に調査する</li>
+      <li>情報が多すぎて整理できない</li>
+      <li>「何が重要か」がわからない</li>
+    </ul>
+    <div class="mt-4 pt-2 border-t border-gray-300 text-center font-bold text-red-600">
+      → 情報の海で溺れ、時間切れ
+    </div>
+  </div>
+</div>
+
+<div class="bg-blue-50 p-6 rounded-lg border-l-8 border-blue-500 shadow-lg transform scale-105">
+  <h3 class="font-bold text-blue-800 mb-4 flex items-center">
+    <carbon:idea class="mr-2 text-yellow-500"/> 仮説思考 (Good)
+  </h3>
+  <div class="text-sm space-y-3 text-blue-900">
+    <p>「まず仮説（ストーリー）を作る」</p>
+    <ul class="list-disc pl-5 space-y-1">
+      <li><b>調べずに</b>仮説を立てる</li>
+      <li>仮説検証に必要な情報<b>だけ</b>調べる</li>
+      <li>間違っていたら仮説を修正する</li>
+    </ul>
+    <div class="mt-4 pt-2 border-t border-blue-200 text-center font-bold text-blue-700">
+      → 1/10 の時間で質の高い結論
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="mt-8 text-center text-sm opacity-60">
+  (例：ラーメン屋の売上改善。エリア全ての店を調べる vs 「客単価が低いのでは？」と仮説を立てて検証する)
+</div>
+
+---
+layout: default
+---
+
+# 仮説は「地図」である
+
+<div class="flex items-center justify-center h-full mt-4">
+
+<div class="grid grid-cols-1 gap-6 max-w-3xl">
+
+<div class="bg-white p-6 rounded-xl border-l-4 border-indigo-500 shadow-md flex items-start">
+  <carbon:map class="text-5xl text-indigo-500 mr-6 flex-shrink-0"/>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">地図があれば、迷わない</h3>
+    <p class="text-gray-600">
+      仮説は「現時点での目的地までの地図」です。<br>
+      もし地図が間違っていても、「ここが違う」と修正して進むことができます。<br>
+      地図がないと、自分がどこにいるのかすら分からなくなります。
+    </p>
+  </div>
+</div>
+
+<div class="bg-white p-6 rounded-xl border-l-4 border-pink-500 shadow-md flex items-start">
+  <carbon:favorite class="text-5xl text-pink-500 mr-6 flex-shrink-0"/>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">間違ってもいい</h3>
+    <p class="text-gray-600">
+      多くの人は「間違ったらどうしよう」と恐れて仮説を立てられません。<br>
+      しかし、仮説に正解・不正解はありません。あるのは「精度の向上」だけです。<br>
+      <span class="font-bold text-pink-600">早く間違えて、早く修正する</span>ことが、正解への最短ルートです。
+    </p>
+  </div>
+</div>
+
+</div>
+
+</div>
+
+---
+layout: default
+---
+
 # 事例：エラー対応の差
 
 <div class="grid grid-cols-2 gap-6 mt-8">
@@ -405,6 +491,46 @@ layout: default
     <div class="flex items-center"><carbon:code class="mr-2 opacity-50"/> Aモジュールを検証するコードを少し書く</div>
     <div class="flex items-center font-bold text-lg text-blue-700 mt-2 bg-blue-100 p-2 rounded justify-center">
       <carbon:checkmark-outline class="mr-2"/> 一発で解決
+    </div>
+  </div>
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# 事例2：パフォーマンス改善
+
+<div class="grid grid-cols-2 gap-6 mt-8">
+
+<div class="bg-red-50 p-6 rounded-lg border border-red-100">
+  <h3 class="font-bold text-red-800 mb-4 flex items-center"><carbon:warning class="mr-2"/> 試行錯誤（Bad）</h3>
+  <div class="space-y-3 text-sm text-red-900">
+    <div class="font-bold mb-2">「なんか重い...DBかな？」</div>
+    <ul class="list-disc pl-4 space-y-2">
+      <li>とりあえずインデックスを追加してみる</li>
+      <li>メモリ設定を適当に増やしてみる</li>
+      <li>キャッシュを入れてみる</li>
+    </ul>
+    <div class="mt-4 pt-4 border-t border-red-200 text-center font-bold">
+      → 改善せず、コードだけが複雑化
+    </div>
+  </div>
+</div>
+
+<div class="bg-blue-50 p-6 rounded-lg border border-blue-100 shadow-md">
+  <h3 class="font-bold text-blue-800 mb-4 flex items-center"><carbon:idea class="mr-2"/> 仮説思考（Good）</h3>
+  <div class="space-y-3 text-sm text-blue-900">
+    <div class="flex items-center"><carbon:search class="mr-2"/> <b>事実</b>：計測ツールでボトルネック特定</div>
+    <div class="bg-white p-2 rounded shadow-sm border border-blue-100">
+      「DBは速い。外部API待ちが長い」<br>
+      <span class="text-xs text-blue-500">→ APIタイムアウト設定が原因では？（仮説）</span>
+    </div>
+    <div class="flex items-center"><carbon:settings-check class="mr-2"/> <b>検証</b>：設定変更のみでテスト</div>
+    <div class="mt-2 text-center font-bold text-blue-700">
+      → 設定1行の修正で解決！
     </div>
   </div>
 </div>
