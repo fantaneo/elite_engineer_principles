@@ -40,21 +40,21 @@ layout: default
   <div class="text-sm opacity-60 ml-9">価値最大化のマインドセット</div>
 </div>
 
-<div class="hover:bg-gray-100 p-2 rounded transition">
+<!-- <div class="hover:bg-gray-100 p-2 rounded transition">
   <carbon:chart-pie class="inline-block mr-2 text-blue-500" />
   <b>2. 20/80 の法則と優先順位</b>
   <div class="text-sm opacity-60 ml-9">一点突破の極意</div>
-</div>
+</div> -->
 
 <div class="hover:bg-gray-100 p-2 rounded transition">
   <carbon:idea class="inline-block mr-2 text-blue-500" />
-  <b>3. 仮説思考</b>
+  <b>2. 仮説思考</b>
   <div class="text-sm opacity-60 ml-9">手を動かす前に頭を動かす</div>
 </div>
 
 <div class="hover:bg-gray-100 p-2 rounded transition">
   <carbon:education class="inline-block mr-2 text-blue-500" />
-  <b>4. 基礎への向き合い方</b>
+  <b>3. 基礎への向き合い方</b>
   <div class="text-sm opacity-60 ml-9">急がば回れ</div>
 </div>
 
@@ -123,11 +123,11 @@ layout: default
       </li>
     </ul>
 
-    <div class="mt-8 bg-yellow-50 p-4 rounded text-sm text-yellow-800 border-l-4 border-yellow-400">
-      <b>💡 具体例</b><br>
-      ソフトウェア機能の利用率は 40%程度。<br>
-      資料作成では、フォントや体裁（80%の努力）より、伝わる内容（20%の核心）に注力する。
-    </div>
+<div class="mt-8 bg-yellow-50 p-4 rounded text-sm text-yellow-800 border-l-4 border-yellow-400">
+  <b>💡 具体例</b><br>
+  ソフトウェア機能の利用率は 40%程度。<br>
+  資料作成では、フォントや体裁（80%の努力）より、伝わる内容（20%の核心）に注力する。
+</div>
   </div>
 </div>
 
@@ -246,6 +246,33 @@ layout: default
   </div>
 </div>
 
+</div>
+
+---
+layout: default
+---
+
+# プログラマーの三大美徳（ラリー・ウォール）
+
+<div class="mt-8">
+  <div class="bg-gray-50 p-6 rounded-xl border-l-4 border-gray-500 mb-8">
+    <div class="text-lg mb-2">プログラミング言語 <span class="font-bold">Perl</span> の生みの親であるラリー・ウォールは、優秀なプログラマーには3つの美徳があると提唱しました。その筆頭が「怠惰」です。</div>
+  </div>
+
+  <div class="bg-blue-50 p-6 rounded-xl border border-blue-100 shadow-lg">
+    <h3 class="text-2xl font-bold text-blue-800 mb-4 flex items-center">
+      <carbon:star class="mr-2 text-yellow-500"/> 怠惰 (Laziness)
+    </h3>
+    <div class="text-lg space-y-4 text-blue-900">
+      <p>
+        全体の労力を減らすために、手間を惜しまず自動化スクリプトを書いたり、ドキュメントを書いたりする気質。
+      </p>
+      <div class="font-bold text-xl text-center py-2 bg-white rounded-lg shadow-sm text-blue-600">
+        「後で自分が楽をするために、今苦労する」
+      </div>
+      <p class="text-right text-sm opacity-70">—— という姿勢です。</p>
+    </div>
+  </div>
 </div>
 
 ---
@@ -427,7 +454,7 @@ layout: default
 </div>
 
 ---
-layout: end
+layout: center
 class: text-center
 ---
 
