@@ -641,6 +641,270 @@ layout: default
 </div>
 
 ---
+layout: default
+---
+
+# プラクティス1：理解に時間をかける
+
+<div class="grid grid-cols-2 gap-8 mt-8">
+
+<div class="space-y-6">
+  <div class="bg-yellow-50 p-6 rounded-xl border-l-4 border-yellow-500">
+    <h3 class="font-bold text-yellow-800 mb-3 flex items-center">
+      <carbon:warning class="mr-2"/> よくある誤解
+    </h3>
+    <div class="text-sm space-y-2 text-yellow-900">
+      <p>「理解が十分でないまま手を動かして努力」</p>
+      <div class="pl-4 border-l-2 border-yellow-300 mt-2">
+        → 空回りになるだけで身につかない<br>
+        → あやふやの試行錯誤は忘れやすい<br>
+        → 「早くできるように急ぐ努力」が本質的な理解を遠ざける
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-500 shadow-md">
+    <h3 class="font-bold text-blue-800 mb-3 flex items-center">
+      <carbon:idea class="mr-2"/> 真実
+    </h3>
+    <div class="text-sm text-blue-900">
+      <p class="font-bold mb-2">どんなに頭がいい人でも理解には時間がかかる</p>
+      <p class="text-xs opacity-80">
+        頭のいい人が理解が早いように見えるのは、時間をかけて基礎を積み重ねているので、
+        既に理解していることに関して頭のメモリにコンテキスト（文脈）が載っているから。
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-md">
+  <h3 class="font-bold text-lg mb-4 flex items-center border-b pb-2">
+    <carbon:checkmark-outline class="mr-2 text-green-500"/> 理解の3要素
+  </h3>
+  <div class="space-y-4">
+    <div class="flex items-start p-3 bg-green-50 rounded-lg">
+      <div class="w-8 h-8 rounded-full bg-green-500 text-white flex items-center justify-center font-bold mr-3 flex-shrink-0">1</div>
+      <div>
+        <div class="font-bold text-green-800">構造をつかんで説明できる</div>
+        <div class="text-xs opacity-70 mt-1">人に説明できるレベルまで理解する</div>
+      </div>
+    </div>
+    <div class="flex items-start p-3 bg-blue-50 rounded-lg">
+      <div class="w-8 h-8 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold mr-3 flex-shrink-0">2</div>
+      <div>
+        <div class="font-bold text-blue-800">即座に取り出して使える</div>
+        <div class="text-xs opacity-70 mt-1">いつでもどこでも応用できる状態</div>
+      </div>
+    </div>
+    <div class="flex items-start p-3 bg-purple-50 rounded-lg">
+      <div class="w-8 h-8 rounded-full bg-purple-500 text-white flex items-center justify-center font-bold mr-3 flex-shrink-0">3</div>
+      <div>
+        <div class="font-bold text-purple-800">知見を踏まえて応用がきく</div>
+        <div class="text-xs opacity-70 mt-1">新しい状況にも適用できる</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# プラクティス2：小さなドキュメントを書く
+
+<div class="mt-6 space-y-4">
+
+<div class="bg-gradient-to-r from-orange-50 to-yellow-50 p-6 rounded-xl border-l-4 border-orange-500 shadow-md">
+  <h3 class="text-xl font-bold text-orange-900 mb-2 flex items-center">
+    <carbon:document class="mr-2"/> コードの前にドキュメントを書く
+  </h3>
+  <div class="text-orange-900 text-base">
+    考えているときに書けば、自動的に〝ドキュメント〟になる
+  </div>
+</div>
+
+<div class="grid grid-cols-2 gap-4">
+  <div class="bg-white p-4 rounded-xl border border-blue-200 shadow-sm">
+    <div class="flex items-center mb-3">
+      <div class="bg-blue-100 p-2 rounded-full mr-2">
+        <carbon:idea class="text-xl text-blue-600"/>
+      </div>
+      <h4 class="font-bold text-base text-blue-900">メリット1：頭の整理</h4>
+    </div>
+    <p class="text-xs text-gray-700 leading-relaxed">
+      ドキュメントを書くことで<span class="font-bold text-blue-700">自分の頭が整理される</span>。
+      抜け落ちていた視点などに気づくことができる。
+    </p>
+  </div>
+
+  <div class="bg-white p-4 rounded-xl border border-green-200 shadow-sm">
+    <div class="flex items-center mb-3">
+      <div class="bg-green-100 p-2 rounded-full mr-2">
+        <carbon:time class="text-xl text-green-600"/>
+      </div>
+      <h4 class="font-bold text-base text-green-900">メリット2：時間節約</h4>
+    </div>
+    <p class="text-xs text-gray-700 leading-relaxed">
+      考えているときに書けば、それをシェアするだけですむ。
+      <span class="font-bold text-green-700">後でまとめて退屈なドキュメントを書かなくてよい</span>。
+    </p>
+  </div>
+</div>
+
+<div class="bg-blue-50 p-4 rounded-xl border border-blue-200">
+  <h4 class="font-bold text-blue-900 mb-2 flex items-center">
+    <carbon:light-filled class="mr-2 text-yellow-500"/> 実践のポイント
+  </h4>
+  <ul class="space-y-1.5 text-xs text-blue-900">
+    <li class="flex items-start">
+      <carbon:arrow-right class="mr-2 mt-0.5 flex-shrink-0"/>
+      <span>完璧なドキュメントを目指さない（小さく始める）</span>
+    </li>
+    <li class="flex items-start">
+      <carbon:arrow-right class="mr-2 mt-0.5 flex-shrink-0"/>
+      <span>思考の過程をそのまま書き留める</span>
+    </li>
+    <li class="flex items-start">
+      <carbon:arrow-right class="mr-2 mt-0.5 flex-shrink-0"/>
+      <span>コードを書く前に「何をするか」「なぜそうするか」を書く</span>
+    </li>
+  </ul>
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# プラクティス3：メンタルモデルをつくる
+
+<div class="mt-4 space-y-4">
+
+<div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-xl border-l-4 border-purple-500 shadow-lg">
+  <h3 class="text-xl font-bold text-purple-900 mb-2 flex items-center">
+    <carbon:chart-network class="mr-2 text-2xl"/> メンタルモデルとは？
+  </h3>
+  <p class="text-base text-purple-900 leading-relaxed">
+    人々が世界を理解し、予測し、解釈し、新しい状況に適用するための、
+    <span class="font-bold text-purple-700">自己の心の中のイメージや理論</span>のこと。
+  </p>
+</div>
+
+<div class="grid grid-cols-2 gap-4">
+  <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-md">
+    <h4 class="font-bold text-base mb-3 text-gray-800 flex items-center border-b pb-2">
+      <carbon:flash class="mr-2 text-yellow-500"/> なぜ重要か？
+    </h4>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-start">
+        <carbon:arrow-right class="mr-2 mt-0.5 text-blue-500 flex-shrink-0 text-xs"/>
+        <span>頭の中で素早く情報処理をするために有効</span>
+      </div>
+      <div class="flex items-start">
+        <carbon:arrow-right class="mr-2 mt-0.5 text-blue-500 flex-shrink-0 text-xs"/>
+        <span>頭の中で考えを整理できる</span>
+      </div>
+      <div class="flex items-start">
+        <carbon:arrow-right class="mr-2 mt-0.5 text-blue-500 flex-shrink-0 text-xs"/>
+        <span>問題発見に至るプロセスが大幅に高速化</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-blue-50 p-5 rounded-xl border-l-4 border-blue-500 shadow-md">
+    <h4 class="font-bold text-base mb-3 text-blue-900 flex items-center border-b border-blue-200 pb-2">
+      <carbon:tools class="mr-2"/> どう作るか？
+    </h4>
+    <div class="space-y-2 text-sm text-blue-900">
+      <div class="flex items-start">
+        <carbon:checkmark-outline class="mr-2 mt-0.5 text-green-500 flex-shrink-0 text-xs"/>
+        <span>自分の業種・業態に合った思考の枠組みを学ぶ</span>
+      </div>
+      <div class="flex items-start">
+        <carbon:checkmark-outline class="mr-2 mt-0.5 text-green-500 flex-shrink-0 text-xs"/>
+        <span>経験を通じて自分なりの脳内イメージをつくる</span>
+      </div>
+      <div class="flex items-start">
+        <carbon:checkmark-outline class="mr-2 mt-0.5 text-green-500 flex-shrink-0 text-xs"/>
+        <span>時間をかけて練り上げる（人それぞれ異なる）</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# プラクティス4：偉大な習慣を身につける
+
+<div class="mt-3 space-y-3">
+
+<div class="bg-gradient-to-r from-indigo-50 to-blue-50 p-4 rounded-xl border-l-4 border-indigo-500 shadow-lg">
+  <div class="flex items-center mb-2">
+    <carbon:trophy class="text-3xl text-yellow-500 mr-2"/>
+    <div>
+      <h3 class="text-lg font-bold text-indigo-900">ケント・ベックの言葉</h3>
+      <div class="text-xs text-indigo-700 opacity-70">eXtreme Programming 開発者</div>
+    </div>
+  </div>
+  <div class="bg-white p-3 rounded-lg shadow-md border-l-4 border-yellow-500">
+    <p class="text-lg font-bold text-gray-800 text-center leading-snug">
+      「私は偉大なプログラマではなく、<br>
+      <span class="text-blue-600">偉大な習慣を身につけたプログラマだ</span>」
+    </p>
+  </div>
+</div>
+
+<div class="grid grid-cols-2 gap-3">
+  <div class="bg-white p-3 rounded-xl border border-gray-200 shadow-md">
+    <h4 class="font-bold text-sm mb-2 text-gray-800 flex items-center border-b pb-1.5">
+      <carbon:light-filled class="mr-2 text-yellow-500"/> 本質的な気づき
+    </h4>
+    <div class="space-y-1.5 text-xs">
+      <p class="font-bold text-blue-700">
+        どんな人も、最初は難しく、理解には時間がかかる
+      </p>
+    </div>
+  </div>
+
+  <div class="bg-green-50 p-3 rounded-xl border-l-4 border-green-500 shadow-md">
+    <h4 class="font-bold text-sm mb-2 text-green-900 flex items-center border-b border-green-200 pb-1.5">
+      <carbon:star-filled class="mr-2 text-yellow-500"/> 得られるもの
+    </h4>
+    <div class="space-y-1.5 text-xs text-green-900">
+      <div class="flex items-start">
+        <carbon:checkmark-outline class="mr-1.5 mt-0.5 text-green-600 flex-shrink-0"/>
+        <span class="font-bold">自分が仕事をコントロールできているという感覚</span>
+      </div>
+      <div class="flex items-start">
+        <carbon:checkmark-outline class="mr-1.5 mt-0.5 text-green-600 flex-shrink-0"/>
+        <span class="font-bold">何かわからないことがあっても「自分ならやれる」と思える感覚</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white p-4 rounded-xl shadow-lg">
+  <div class="text-center space-y-2">
+    <div class="text-xl font-bold">
+      才能ではなく、習慣が人を作る
+    </div>
+    <div class="text-sm opacity-90">
+      基礎を大切にする習慣を身につけることで、<br>
+      誰でも一流のエンジニアになれる
+    </div>
+  </div>
+</div>
+
+</div>
+
+---
 layout: center
 class: text-center
 ---
