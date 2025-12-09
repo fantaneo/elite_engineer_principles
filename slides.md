@@ -27,6 +27,68 @@ title: 世界一流のエンジニアの思考法
 </div>
 
 ---
+layout: two-cols
+---
+
+# 著者について
+
+<div class="text-lg mt-8">
+
+## 牛尾剛（うしお つよし）
+
+<div class="mt-6 space-y-4">
+
+### 🎯 出発点
+- プログラマーとして**3流**と自己評価
+- 子供の頃からの夢をあきらめず努力と工夫を重ねる
+- 人をまとめたり指導することが得意
+
+### 🚀 転機：44歳で米マイクロソフトへ
+- クラウドサービス開発チームに参加
+- **圧倒的な生産性**と**自由な判断体制**に衝撃
+
+</div>
+
+</div>
+
+::right::
+
+<div class="mt-16 ml-8">
+
+### 💡 成長のプロセス
+
+<div class="space-y-6 mt-8">
+
+<div class="bg-blue-50 p-4 rounded-lg">
+  <div class="font-bold text-blue-700 mb-2">観察と学び</div>
+  <div class="text-sm">
+    一流の同僚を観察し、日常的な良い習慣が高い生産性を生むことに気づく
+  </div>
+</div>
+
+<div class="bg-green-50 p-4 rounded-lg">
+  <div class="font-bold text-green-700 mb-2">実践と模倣</div>
+  <div class="text-sm">
+    同僚の思考法を注意深く真似し、徐々にスキルアップ
+  </div>
+</div>
+
+<div class="bg-purple-50 p-4 rounded-lg">
+  <div class="font-bold text-purple-700 mb-2">成果</div>
+  <div class="text-sm">
+    世界最高峰のチームの一員として活躍できるように
+  </div>
+</div>
+
+</div>
+
+<div class="mt-8 text-sm opacity-70 italic">
+「教えを受け継ぎ実践する」姿勢が本書の出発点
+</div>
+
+</div>
+
+---
 layout: default
 ---
 
