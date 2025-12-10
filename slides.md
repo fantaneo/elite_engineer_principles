@@ -166,7 +166,7 @@ class: text-center
 layout: default
 ---
 
-# レイジワーク (Efficient Value Maximization)
+# 価値の最大化 (Efficient Value Maximization)
 
 <div class="flex flex-col h-full justify-center">
 
@@ -240,6 +240,31 @@ layout: default
 </div>
 
 </div>
+
+---
+layout: default
+---
+
+# 具体例
+## システム開発
+
+<div class="grid grid-cols-2 gap-4">
+<div>
+
+### 100%の品質のシステムを構築
+膨大な開発時間が必要
+
+### 80%の品質のシステムを構築
+100%の品質に比べてかなりの開発時間を短縮
+
+</div>
+<div>
+
+![パレートの法則](/assets/2025-12-11%204.05.17.png)
+
+</div>
+</div>
+
 
 ---
 layout: default
@@ -339,23 +364,6 @@ layout: default
     </div>
   </div>
 </div>
-
-<div>
-  <h3 class="font-bold text-lg mb-4 flex items-center border-b-2 border-green-500 pb-2">
-    <carbon:hourglass class="mr-2"/> 集中のハック
-  </h3>
-
-  <div class="bg-gray-100 p-6 rounded-lg text-center border-2 border-dashed border-gray-300">
-    <div class="text-4xl font-bold text-gray-800 mb-2">4時間</div>
-    <div class="text-sm text-gray-600">1つのことだけに集中する</div>
-  </div>
-
-  <div class="mt-4 flex items-start text-sm opacity-80 bg-yellow-50 p-3 rounded text-yellow-800">
-    <carbon:warning-alt class="mr-2 mt-1 flex-shrink-0"/>
-    マルチタスクのコンテキストスイッチによるロスを防ぐ
-  </div>
-</div>
-
 </div>
 
 ---
@@ -925,13 +933,6 @@ layout: default
     <h3 class="font-bold">Be Lazy</h3>
   </div>
   <p class="text-sm opacity-70 pl-11">「より少ない時間で最大の価値」を目指す。<br>忙しいことは美徳ではない。</p>
-</div>
-
-<div class="bg-white border border-gray-100 p-5 rounded-xl shadow-sm hover:shadow-md transition">
-  <div class="flex items-center mb-2">
-    <div class="bg-indigo-100 p-2 rounded-full mr-3"><carbon:chart-pie class="text-indigo-600"/></div>
-    <h3 class="font-bold">選択と集中（20/80）</h3>
-  </div>
   <p class="text-sm opacity-70 pl-11">本当に重要な「1つ」以外は捨てる勇気を持つ。</p>
 </div>
 
@@ -954,11 +955,73 @@ layout: default
 </div>
 
 ---
+layout: default
+---
+
+# 世界一流のエンジニアは仕事を楽しんでいる
+
+<div class="mt-3">
+
+## 楽しむことが最高のパフォーマンスを生む
+
+<div class="grid grid-cols-1 gap-6 mt-8">
+
+<div class="bg-gradient-to-r from-purple-50 to-pink-50 p-3 rounded-xl border border-purple-100">
+  <div class="flex items-start">
+    <div class="bg-purple-100 p-3 rounded-full mr-4 mt-1">
+      <carbon:face-satisfied class="text-purple-600 text-2xl"/>
+    </div>
+    <div>
+      <h3 class="font-bold text-lg mb-3">楽しさが生産性を高める</h3>
+      <p class="text-sm leading-relaxed opacity-80">
+        一流のエンジニアは、難しい問題を解くことにワクワクし、<br/>
+        新しい技術を学ぶことに喜びを感じている。<br/>
+        <span class="font-semibold text-purple-700">楽しむことで、集中力と創造性が最大化される。</span>
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="bg-gradient-to-r from-orange-50 to-amber-50 p-3 rounded-xl border border-orange-100">
+  <div class="flex items-start">
+    <div class="bg-orange-100 p-3 rounded-full mr-4 mt-1">
+      <carbon:light class="text-orange-600 text-2xl"/>
+    </div>
+    <div>
+      <h3 class="font-bold text-lg mb-3">楽しむための実践ポイント</h3>
+      <ul class="text-sm space-y-2 opacity-80">
+        <li>✓ <span class="font-semibold">好奇心を大切に</span>：「なぜ？」「どうやって？」を追求する</li>
+        <li>✓ <span class="font-semibold">小さな成功を祝う</span>：バグ修正や新機能実装を楽しむ</li>
+        <li>✓ <span class="font-semibold">学びをゲーム化</span>：新しい技術習得を冒険として捉える</li>
+        <li>✓ <span class="font-semibold">仲間と共有</span>：チームで喜びを分かち合う</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+---
 layout: center
 class: text-center
 ---
 
-# ご清聴ありがとうございました
+<div class="mt-8 p-6 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-xl shadow-lg">
+  <div class="flex items-center justify-center">
+    <carbon:favorite class="text-7xl mr-10"/>
+    <p class="text-3xl font-bold">
+      「楽しむこと」こそが、一流への最短ルート
+    </p>
+  </div>
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Thank you
 
 <div class="mt-8 text-sm opacity-60">
   Reference: 『世界一流エンジニアの思考法』 (牛尾 剛 著)
